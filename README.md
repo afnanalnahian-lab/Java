@@ -1,0 +1,1 @@
+A collection of Java programs, lab assignments, and problem-solving exercises. This repository tracks my progress in learning core Java syntax, data structures, and Object-Oriented Programming (OOP) concepts.
